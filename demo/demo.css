@@ -1,0 +1,18 @@
+.demo-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 14px;
+  min-height: 36px;
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 1px solid #dbe5d8;
+  background: #e8efe5;
+  color: #385442;
+  font-size: 13px;
+}
+.demo-banner a { text-decoration: underline; text-underline-offset: 2px; }
+#demo-root > p { padding: 18px; }

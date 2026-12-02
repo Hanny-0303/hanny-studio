@@ -1,0 +1,85 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(245px, 290px);
+  gap: 18px;
+  align-items: start;
+}
+.dashboard-main { min-width: 0; }
+.dashboard-desk { min-width: 0; display: grid; align-content: start; gap: 14px; }
+.desk-panel { padding: 14px; }
+.desk-panel h2 { margin: 0; font-size: 17px; min-width: 0; }
+.desk-heading { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.desk-heading h2 { flex: 1; }
+.desk-toggle {
+  width: 100%;
+  min-height: 34px;
+  padding: 3px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  text-align: start;
+  font-weight: inherit;
+}
+.desk-toggle svg, .project-grip { color: #617764; flex: none; }
+.desk-memo, .desk-project textarea {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  resize: vertical;
+  overflow-wrap: anywhere;
+}
+.desk-memo { min-height: 155px; background: #faf9f2; }
+.desk-projects { display: grid; gap: 8px; margin-top: 8px; }
+.desk-project { min-width: 0; border: 1px solid #e1e8dc; border-radius: 10px; background: #f8faf6; padding: 7px; }
+.desk-project-heading { display: flex; align-items: center; gap: 3px; }
+.desk-project-heading b, .desk-project-heading input { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.desk-project-heading input { width: 100%; padding: 6px 7px; }
+.desk-project-heading .icon-btn { flex: none; padding: 5px; }
+.desk-project[tabindex] .project-grip { cursor: grab; touch-action: none; }
+.desk-project[tabindex] .project-grip:active { cursor: grabbing; }
+.project-delete-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; padding: 4px; font-size: 12px; }
+.project-delete-confirm button:last-child, .project-remove:hover { color: #a6433b; background: #faece9; }
+.desk-project-fields { display: grid; gap: 8px; margin: 8px 2px 2px; }
+.desk-project-fields label { display: grid; gap: 3px; font-size: 13px; }
+.desk-project-fields input, .desk-project-fields textarea { margin: 0; padding: 6px 7px; width: 100%; }
+.desk-project-fields textarea { min-height: 80px; }
+.project-links { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; padding-left: 19px; font-size: 13px; }
+.project-links a, .project-links button { display: inline-flex; align-items: center; gap: 4px; }
+.project-notes { margin: 3px 3px 2px 19px; }
+.project-notes p { white-space: pre-wrap; overflow-wrap: anywhere; color: #4e6153; line-height: 1.45; font-size: 14px; }
+.project-notes .clamped, .topic-brief-preview { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.project-notes .clamped { -webkit-line-clamp: 3; }
+.project-notes .text-button { padding-inline: 0; }
+.desk-save-error { color: #7d502c; padding-inline: 6px; font-size: 13px; }
+.published-topics { margin-top: 22px; }
+.published-topics h2 { margin-bottom: 10px; }
+.published-topics h2 > span { margin-left: 4px; font-size: 14px; font-weight: 500; color: #667768; }
+.published-topics .empty { padding: 16px; }
+.topic-cell { align-items: flex-start; }
+.topic-text { flex: 1; min-width: 0; }
+.topic-title-line { display: flex; align-items: flex-start; gap: 5px; }
+.topic-title-line .topic-link { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.dashboard-grid .workspace-table :is(td,th) { padding-inline: 10px; }
+.topic-brief-preview {
+  -webkit-line-clamp: 2;
+  margin: 3px 0 0;
+  color: #657065;
+  font-size: 13px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.topic-actions { flex: none; display: flex; align-items: center; gap: 2px; }
+.topic-actions .icon-btn { padding: 5px; }
+.topic-pin.is-pinned { color: #8f5028; }
+.topic-pin.is-pinned svg { fill: #f1ba8b; }
+.workspace-table tr.topic-partial td { background: #fdf5d9; }
+.workspace-table tr.topic-partial:hover td { background: #f9efca; }
+.workspace-table tr.topic-pinned td { background: #fbebdd; }
+.workspace-table tr.topic-pinned:hover td { background: #f8e3d2; }
+.workspace-table tr.topic-pinned.topic-partial td:first-child { box-shadow: inset 4px 0 #e6c664; }
+
+@media(max-width: 950px) {
+  .dashboard-grid { grid-template-columns: minmax(0,1fr); }
+}

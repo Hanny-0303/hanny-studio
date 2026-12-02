@@ -1,0 +1,55 @@
+.creative-launch { gap:7px; }
+.creative-body { display:flex; flex-direction:column; gap:19px; }
+.creative-actions { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; }
+.creative-choice { display:flex; align-items:center; gap:9px; border:1px solid #dfe5dd; border-radius:10px; padding:12px 10px; color:#526357; text-align:left; font-size:14px; min-width:0; background:#fff; }
+.creative-choice span { flex:1; }
+.creative-choice[aria-pressed=true] { background:#e9f0e6; border-color:#99b398; color:#365c40; font-weight:600; }
+.creative-choice:hover { border-color:#7caa85; }
+.creative-choice svg { flex-shrink:0; }
+.creative-section-head,.creative-link-head { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.creative-section-head h3 { font-size:16px; }
+.creative-preview { display:flex; min-height:190px; gap:8px; padding:8px; background:#f3f5ef; border:1px solid #e0e7da; border-radius:13px; }
+.creative-pane { min-width:0; position:relative; border:1px solid; border-radius:9px; display:flex; flex-direction:column; cursor:grab; }
+.creative-pane.pane-writing { background:#f9e9e4; border-color:#e5c6ba; color:#8e5447; }
+.creative-pane.pane-cover { background:#edeaf6; border-color:#d6cde9; color:#6e5a95; }
+.creative-pane.pane-studio { background:#e6efe1; border-color:#c1d7b7; color:#466b48; }
+.creative-pane.dragging { opacity:.6; cursor:grabbing; }
+.pane-bar { display:flex; justify-content:space-between; align-items:center; min-height:35px; padding:5px 7px; gap:2px; border-bottom:1px solid #0000000d; }
+.pane-bar .row { gap:1px; }
+.pane-bar button { border-radius:5px; padding:4px; display:grid; place-items:center; }
+.pane-bar button:hover:not(:disabled) { background:#fff9; }
+.pane-bar .pane-grip { cursor:grab; touch-action:none; }
+.pane-bar .pane-grip:active { cursor:grabbing; }
+.pane-center { display:flex; flex:1; align-items:center; justify-content:center; flex-direction:column; padding:14px 5px; gap:8px; text-align:center; overflow-wrap:anywhere; }
+.pane-center strong { font-size:15px; }
+.pane-center small { color:inherit; opacity:.75; font-variant-numeric:tabular-nums; }
+.pane-resizer { position:absolute; right:-9px; top:38px; bottom:4px; width:11px; z-index:2; cursor:col-resize; touch-action:none; }
+.pane-resizer::after { content:''; width:3px; height:32px; position:absolute; top:50%; left:4px; transform:translateY(-50%); border-radius:3px; background:#8fa08d; }
+.pane-resizer:hover::after { background:#476e4a; }
+.creative-note { display:flex; align-items:flex-start; gap:8px; font-size:13px; color:var(--muted); margin-top:-10px; }
+.creative-note svg { flex-shrink:0; margin-top:2px; }
+.creative-link-head { border-top:1px solid var(--line); padding-top:14px; }
+.creative-link-head .text-button { display:flex; align-items:center; gap:6px; }
+.creative-link-head span { font-size:13px; color:var(--muted); }
+.creative-link-form { display:grid; gap:12px; background:#f7f8f4; border:1px solid var(--line); border-radius:10px; padding:14px; }
+.creative-link-form label { display:grid; gap:5px; font-size:14px; font-weight:500; }
+.creative-link-form p { color:var(--muted); font-size:13px; }
+.creative-link-form button { justify-self:start; }
+.creative-link-form .creative-error { color:#b64a42; }
+.creative-message { color:#48634e; font-size:14px; background:#e9f0e5; padding:10px 12px; border-radius:8px; }
+.creative-footer { display:flex; justify-content:flex-end; gap:10px; padding-top:8px; border-top:1px solid var(--line); }
+@media(max-width:760px) {
+ .creative-launch { font-size:12px; padding:8px; }
+ .creative-launch svg { display:none; }
+ .creative-actions { gap:5px; }
+ .creative-choice { flex-direction:column; text-align:center; gap:5px; padding:8px 4px; font-size:12px; }
+ .creative-choice[aria-pressed=true] { box-shadow:inset 0 0 0 1px #acc3a9; }
+ .creative-choice > svg:last-child { display:none; }
+ .creative-preview { min-height:160px; gap:6px; padding:5px; }
+ .pane-bar { padding:3px; }
+ .pane-bar > svg { display:none; }
+ .pane-bar button { padding:3px; }
+ .pane-center strong { font-size:12px; }
+ .pane-center svg { width:23px; }
+ .creative-note { font-size:12px; }
+}
